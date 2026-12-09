@@ -1,5 +1,9 @@
 # Releases
 
+## Unreleased
+
+- Declare Rust 1.88 as the minimum supported version in `rust-version`, the version the Bake development tooling requires: with an older version, Cargo's version-aware resolver selected two `bake` versions for the private task package, which then failed to build.
+
 ## v0.1.1
 
 - Derive the `base-design-author` and `base-design-review` skill names from the package and filename, instead of repeating them in front matter. Installed names are unchanged.
